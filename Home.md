@@ -1,4 +1,4 @@
-# ConnectIn
+# ConnectIn | A LinkedIn Clone
 
 Welcome To ConnectIn's Wiki
 
