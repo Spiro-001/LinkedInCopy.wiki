@@ -1,6 +1,6 @@
-LinkedIn Copy (WILL CHANGE NAME)
+# LinkedIn Copy (WILL CHANGE NAME)
 
-##LinkedIn Website
+## LinkedIn Website
 + [Feature List](https://github.com/Spiro-001/LinkedInCopy/wiki/Feature-List)
 + System Structure
 + Sample Seeds
