@@ -1,4 +1,4 @@
-# LinkedIn Copy (WILL CHANGE NAME)
+# ConnectIn
 
 Welcome To ConnectIn
 
