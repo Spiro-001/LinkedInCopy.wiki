@@ -1,6 +1,6 @@
 # ConnectIn
 
-Welcome To ConnectIn
+Welcome To ConnectIn's Wiki
 
 ## LinkedIn Website
 + [Feature List](https://github.com/Spiro-001/LinkedInCopy/wiki/Feature-List)
