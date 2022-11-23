@@ -1,3 +1,4 @@
+[Home](https://github.com/Spiro-001/LinkedInCopy/wiki)
 
 [Feature List](https://github.com/Spiro-001/LinkedInCopy/wiki/Feature-List)
 
