@@ -1,4 +1,3 @@
-# Feature List
 LinkedIn, a LinkedIn clone, is a networking platform for those who want to connect people from all over the world in the same or different fields. LinkedIn will allow users to connect with people, chat with people, make posts, make comments, like post and comments, and to look for jobs.
 
 ## 1. Hosting on Render (1 Day)
