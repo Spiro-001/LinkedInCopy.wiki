@@ -1,1 +1,1 @@
-w
+![ConnectIn Active Records Relationship Model](file:///C:/Users/yhkim/Downloads/ConnectIn%20Active%20Records.svg)
