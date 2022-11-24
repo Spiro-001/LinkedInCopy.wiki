@@ -1,1 +1,1 @@
-![ConnectIn Active Records Relationship Model](file:///C:/Users/yhkim/Downloads/ConnectIn%20Active%20Records.svg)
+![ConnectIn Active Records Relationship Model](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/ConnectIn%20Active%20Records.png)
