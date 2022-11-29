@@ -1,3 +1,6 @@
+* `/home`
+* `/uas`
+  * `/login-submit`
 * `/feed`
 * `/mynetwork`
 * `/jobs`
