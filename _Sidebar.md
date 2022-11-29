@@ -4,7 +4,7 @@
 
 [System Structure](https://github.com/Spiro-001/LinkedInCopy/wiki/System-Structure)
 
-[Sample Seeds](https://github.com/Spiro-001/LinkedInCopy/wiki/Sample-State)
+[Sample State](https://github.com/Spiro-001/LinkedInCopy/wiki/Sample-State)
 
 [Front End Routes](https://github.com/Spiro-001/LinkedInCopy/wiki/Front-End-Routes)
 
