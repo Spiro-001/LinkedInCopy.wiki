@@ -15,6 +15,11 @@
 * `POST /api/` -
 * `DELETE /api/` -
 
+### `companies`
+* `GET /api/` - 
+* `POST /api/` -
+* `DELETE /api/` -
+
 ### `posts`
 * `GET /api/` - 
 * `POST /api/` -
