@@ -51,6 +51,14 @@
 | reply_id    | integer   | not null, foreign_key, indexed |
 | emoji       | text      | not null                       |
 
+## `connections`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, foreign_key, indexed |
+| connection_id | integer   | not null, foreign_key, indexed |
+
 # Version 1.1 | Active Records Relationship
 ![v1.1](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/Version_1.1/ConnectIn%20Active%20Records%2001.png)
 ![v1.1](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/Version_1.1/ConnectIn%20Active%20Records%2002.png)
