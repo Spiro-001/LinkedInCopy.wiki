@@ -9,6 +9,17 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+`users` connect to other `users` via `connections`
+
+## `groups`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign_key, indexed |
+
+`users` connect to groups via `connections`
+
 ## `posts`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
