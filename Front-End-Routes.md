@@ -21,7 +21,7 @@
     * `/life`
     * `/people`
     * `/videos`
-    * `/?isFollowingPage={boolean}
+    * `/?isFollowingPage={boolean}`
 * `/groups`
   * `/:group_id`
 
