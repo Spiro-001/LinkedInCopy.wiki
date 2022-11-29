@@ -1,13 +1,13 @@
 ## `users`
-| column name     | data type | details                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null                  |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| column name       | data type | details                   |
+|-------------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 * index on `username, unique: true`
 * index on `email, unique: true`
@@ -23,10 +23,12 @@
 
 ## `groups`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign_key, indexed |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign_key, indexed |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
 * `belongs_to user`
@@ -34,14 +36,14 @@
 
 
 ## `posts`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign_key, indexed |
-| group_id    | integer   | not null, foreign_key, indexed |
-| body        | text      | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign_key, indexed |
+| `group_id`    | integer   | not null, foreign_key, indexed |
+| `body`        | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
 * `group_id` references `groups`
@@ -50,13 +52,15 @@
 
 ## `comments`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign_key, indexed |
-| group_id    | integer   | not null, foreign_key, indexed |
-| post_id     | integer   | not null, foreign_key, indexed |
-| body        | text      | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign_key, indexed |
+| `group_id`    | integer   | not null, foreign_key, indexed |
+| `post_id`     | integer   | not null, foreign_key, indexed |
+| `body`        | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
 * `group_id` references `groups`
@@ -68,13 +72,15 @@
 
 ## `replies`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign_key, indexed |
-| group_id    | integer   | not null, foreign_key, indexed |
-| comment_id  | integer   | not null, foreign_key, indexed |
-| body        | text      | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign_key, indexed |
+| `group_id`    | integer   | not null, foreign_key, indexed |
+| `comment_id`  | integer   | not null, foreign_key, indexed |
+| `body`        | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
 * `group_id` references `groups`
@@ -87,15 +93,17 @@
 
 ## `likes`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, foreign_key, indexed |
-| group_id    | integer   | not null, foreign_key, indexed |
-| post_id     | integer   | not null, foreign_key, indexed |
-| comment_id  | integer   | not null, foreign_key, indexed |
-| reply_id    | integer   | not null, foreign_key, indexed |
-| emoji       | text      | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, foreign_key, indexed |
+| `group_id`    | integer   | not null, foreign_key, indexed |
+| `post_id`     | integer   | not null, foreign_key, indexed |
+| `comment_id`  | integer   | not null, foreign_key, indexed |
+| `reply_id`    | integer   | not null, foreign_key, indexed |
+| `emoji`       | text      | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references `users`
 * `group_id` references `groups`
@@ -114,11 +122,13 @@
 
 ## `connections`
 
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| user_id       | integer   | not null, foreign_key, indexed |
-| connection_id | integer   | not null, foreign_key, indexed |
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `user_id`       | integer   | not null, foreign_key, indexed |
+| `connection_id` | integer   | not null, foreign_key, indexed |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
 * `user_id` references `users`
 * `connection_id references` `users` or `groups`
