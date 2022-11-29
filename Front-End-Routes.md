@@ -8,7 +8,7 @@
   * `/thread`
     * `/new`
       * `/?searchTerm={user_params}`
-    * `:number_participants-{:hash}`
+    * `:number_participants-{hash}`
 * `/notifications`
   * `/?filter={:filter_type}`
 * `/in`
@@ -21,6 +21,7 @@
     * `/life`
     * `/people`
     * `/videos`
+    * `/?isFollowingPage={boolean}
 * `/groups`
   * `/:group_id`
 
