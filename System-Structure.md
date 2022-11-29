@@ -48,7 +48,6 @@
 * `belongs_to user`
 * `belongs_to group`
 
-
 ## `comments`
 
 | column name | data type | details                        |
