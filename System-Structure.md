@@ -29,6 +29,16 @@
 | post_id     | integer   | not null, foreign_key, indexed |
 | body        | text      | not null                       |
 
+## `replies`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign_key, indexed |
+| group_id    | integer   | not null, foreign_key, indexed |
+| comment_id  | integer   | not null, foreign_key, indexed |
+| body        | text      | not null                       |
+
 # Version 1.1 | Active Records Relationship
 ![v1.1](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/Version_1.1/ConnectIn%20Active%20Records%2001.png)
 ![v1.1](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/Version_1.1/ConnectIn%20Active%20Records%2002.png)
