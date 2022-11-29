@@ -1,2 +1,24 @@
-* `/`
-  * 2
+* `/feed`
+  * ``
+* `/mynetwork`
+* `/jobs`
+* `/messaging
+  * `/thread`
+    * `/new`
+      * `/?searchTerm={user_params}
+    * `:number_participants-{:hash}`
+* `/notifications`
+  * `/?filter={:filter_type}`
+* `/in`
+  * `/:user_name
+* `/company`
+  * `/:company_name`
+    * `/about`
+    * `/posts`
+    * `/jobs`
+    * `/life`
+    * `/people`
+    * `/videos`
+* `/groups`
+  * `/:group_id`
+
