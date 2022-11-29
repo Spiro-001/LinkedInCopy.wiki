@@ -6,6 +6,6 @@
 
 [Sample Seeds](https://github.com/Spiro-001/LinkedInCopy/wiki/Sample-State)
 
-[Front End](https://github.com/Spiro-001/LinkedInCopy/wiki/Front-End-Routes)
+[Front End Routes](https://github.com/Spiro-001/LinkedInCopy/wiki/Front-End-Routes)
 
-[Back End](https://github.com/Spiro-001/LinkedInCopy/wiki/Back-End-Routes)
+[Back End Routes](https://github.com/Spiro-001/LinkedInCopy/wiki/Back-End-Routes)
