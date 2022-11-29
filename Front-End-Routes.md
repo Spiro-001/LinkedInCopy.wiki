@@ -5,12 +5,12 @@
 * `/messaging
   * `/thread`
     * `/new`
-      * `/?searchTerm={user_params}
+      * `/?searchTerm={user_params}`
     * `:number_participants-{:hash}`
 * `/notifications`
   * `/?filter={:filter_type}`
 * `/in`
-  * `/:user_name
+  * `/:user_name`
 * `/company`
   * `/:company_name`
     * `/about`
