@@ -9,7 +9,25 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## 
+## `posts`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign_key, indexed |
+| group_id    | integer   | not null, foreign_key, indexed |
+| body        | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+## `comments`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign_key, indexed |
+| group_id    | integer   | not null, foreign_key, indexed |
+| post_id     | integer   | not null, foreign_key, indexed |
+| body        | text      | not null                       |
 
 # Version 1.1 | Active Records Relationship
 ![v1.1](https://github.com/Spiro-001/LinkedInCopy/blob/main/wiki/Version_1.1/ConnectIn%20Active%20Records%2001.png)
