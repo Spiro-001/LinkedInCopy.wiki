@@ -2,7 +2,7 @@
   * ``
 * `/mynetwork`
 * `/jobs`
-* `/messaging
+* `/messaging`
   * `/thread`
     * `/new`
       * `/?searchTerm={user_params}`
