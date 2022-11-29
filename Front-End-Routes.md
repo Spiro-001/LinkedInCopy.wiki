@@ -1,5 +1,4 @@
 * `/feed`
-  * ``
 * `/mynetwork`
 * `/jobs`
 * `/messaging`
