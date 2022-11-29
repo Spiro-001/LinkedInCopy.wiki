@@ -121,7 +121,7 @@
 | connection_id | integer   | not null, foreign_key, indexed |
 
 * `user_id` references `users`
-* `connection_id references `users` or `groups`
+* `connection_id references` `users` or `groups`
 * `users` connect to `groups` or other `users` via `connections`
 
 # Version 1.1 | Active Records Relationship
