@@ -57,8 +57,8 @@
 * `DELETE /api/jobs` - clear search
 
 ### `mynetwork` ?
-* `GET /api/my_network` - gets your network feed
-* `DELETE /api/my_network` - remove network feed
+* `GET /api/mynetwork` - gets your network feed
+* `DELETE /api/mynetwork` - remove network feed
 
 ### `messaging`
 * `GET /api/messaging` - gets chat logs
